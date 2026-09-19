@@ -39,14 +39,14 @@
 		"@kaciras/eslint-config-core": "^3.4.2",
 		"@kaciras/eslint-config-typescript": "^3.4.2",
 		"@kaciras/eslint-config-vue": "^3.4.2",
-		"@types/node": "^26.5.1",
-		"@vitejs/plugin-vue": "^6.0.8",
-		"@vitest/coverage-v8": "^5.0.0",
+		"@types/node": "^26.6.1",
+		"@vitejs/plugin-vue": "^6.0.9",
+		"@vitest/coverage-v8": "^5.0.1",
 		"eslint": "^10.10.0",
-		"rollup": "^4.63.1",
+		"rollup": "^4.63.3",
 		"typescript": "^7.0.2",
-		"vite": "^8.2.2",
-		"vitest": "^5.0.0",
-		"vue": "^3.5.42"
+		"vite": "^8.3.0",
+		"vitest": "^5.0.1",
+		"vue": "^3.5.43"
 	}
 }
