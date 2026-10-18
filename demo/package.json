@@ -9,11 +9,11 @@
 	"dependencies": {
 		"bootstrap-icons": "^1.13.2",
 		"prismjs": "^1.30.0",
-		"vue": "^3.5.43"
+		"vue": "^3.5.44"
 	},
 	"devDependencies": {
 		"@types/prismjs": "^1.26.6",
-		"@vitejs/plugin-vue": "^6.0.9",
+		"@vitejs/plugin-vue": "^6.0.10",
 		"vite": "^8.3.4",
 		"vite-plugin-svg-sfc": "workspace:*"
 	}
