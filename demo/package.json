@@ -14,7 +14,7 @@
 	"devDependencies": {
 		"@types/prismjs": "^1.26.6",
 		"@vitejs/plugin-vue": "^6.0.10",
-		"vite": "^8.3.4",
+		"vite": "^8.3.5",
 		"vite-plugin-svg-sfc": "workspace:*"
 	}
 }
